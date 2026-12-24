@@ -20,7 +20,7 @@ Focused on writing clean, meaningful code and continuously leveling up.
 
 ### GitHub Stats
 
-![Stats](./profile/stats.svg?v=1798018218)
+![Stats](./profile/stats.svg?v=1798105644)
 
 ---
 
